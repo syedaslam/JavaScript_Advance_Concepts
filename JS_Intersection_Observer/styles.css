@@ -1,0 +1,16 @@
+body {
+    height: 30000px;
+    margin-top: 1000px;
+}
+
+.ad {
+    height: 100px;
+    width: 100px;
+    padding: 20px;
+    background: yellow;
+    color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
